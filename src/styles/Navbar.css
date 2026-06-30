@@ -1,0 +1,28 @@
+.navbar {
+  background: #1e293b;
+  color: white;
+  padding: 18px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+h2{
+    text-align: left;
+
+}
+.navbar {
+  background: #1e293b;
+  color: white;
+  padding: 18px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-badge {
+  background: #2563eb;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+}
